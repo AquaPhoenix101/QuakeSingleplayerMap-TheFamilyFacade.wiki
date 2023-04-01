@@ -9,7 +9,14 @@ https://quake.fandom.com/wiki/Enforcer_(Q1)
 
 ***
 
-Melee: An enemy that runs up close and attacks the player with a weapon.
+**Melee: An enemy that runs up close and attacks the player with a weapon.**
+
+For my melee enemy of choice, the classic Knight will do perfectly! Their already rotted nature fits right at home with a group of underground cultists, and their sword is nothing to scoff at. Just like the Enforcer, one Knight alone isn't terribly dangerous, but a group of them will have players planning their next moves carefully.
+
+https://quake.fandom.com/wiki/Knight
+
+![image](https://user-images.githubusercontent.com/77979791/229323006-b3fd086a-7ea8-40d5-80fa-d3b999f55243.png)
+
 
 ***
 
@@ -23,4 +30,6 @@ https://quake.fandom.com/wiki/Zombie_(Q1)
 
 ***
 
-Heavy: A large enemy that stands still, takes lots of hits to kill, does lots of damage, and has both a ranged attack and a melee attack.
+**Heavy: A large enemy that stands still, takes lots of hits to kill, does lots of damage, and has both a ranged attack and a melee attack.**
+
+For the role of the heavy enemy, I want to use the Death Knight. Their mix of both ranged and melee attacks, along with their big HP, makes the Death Knight the perfect option for my heavy enemy of choice. Who knows, players might have to face a legion of Knights with a Death Knight as their commander at the back.
