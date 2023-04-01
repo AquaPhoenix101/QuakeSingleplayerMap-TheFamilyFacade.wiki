@@ -33,3 +33,7 @@ https://quake.fandom.com/wiki/Zombie_(Q1)
 **Heavy: A large enemy that stands still, takes lots of hits to kill, does lots of damage, and has both a ranged attack and a melee attack.**
 
 For the role of the heavy enemy, I want to use the Death Knight. Their mix of both ranged and melee attacks, along with their big HP, makes the Death Knight the perfect option for my heavy enemy of choice. Who knows, players might have to face a legion of Knights with a Death Knight as their commander at the back.
+
+https://quake.fandom.com/wiki/Death_Knight
+
+![image](https://user-images.githubusercontent.com/77979791/229323157-903fe0d0-76fc-4167-9db2-e0cac5b8fd9d.png)
