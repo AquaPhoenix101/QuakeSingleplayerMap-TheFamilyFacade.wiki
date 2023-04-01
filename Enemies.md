@@ -4,7 +4,7 @@ For this enemy type, I want to utilize the Enforcers. Though much more militaris
 
 https://quake.fandom.com/wiki/Enforcer_(Q1)
 
-![image](https://user-images.githubusercontent.com/77979791/229322932-91bcfba4-2e0f-4e8e-b3db-a56399965279.png)
+![image](https://user-images.githubusercontent.com/77979791/229323187-3ed7bb2a-6f8e-49f3-b445-59a96d1b84dc.png)
 
 
 ***
@@ -15,7 +15,7 @@ For my melee enemy of choice, the classic Knight will do perfectly! Their alread
 
 https://quake.fandom.com/wiki/Knight
 
-![image](https://user-images.githubusercontent.com/77979791/229323006-b3fd086a-7ea8-40d5-80fa-d3b999f55243.png)
+![image](https://user-images.githubusercontent.com/77979791/229323179-7726c217-33de-40eb-9a0c-72e139f52436.png)
 
 
 ***
@@ -26,7 +26,7 @@ For this enemy type, I plan on using Zombies. Their low HP and ability to be ins
 
 https://quake.fandom.com/wiki/Zombie_(Q1)
 
-![image](https://user-images.githubusercontent.com/77979791/229322840-74a48344-bc99-4203-bc4d-4074562335b2.png)
+![image](https://user-images.githubusercontent.com/77979791/229323172-fd41d2db-604e-43ef-9375-99c52a0a6922.png)
 
 ***
 
