@@ -1,5 +1,17 @@
-Ranged: An enemy that stands still and shoots at the player.
+**Ranged: An enemy that stands still and shoots at the player.**
+
+For this enemy type, I want to utilize the Enforcers. Though much more militaristic than you'd expect to find around cultists, they've decided to hire some extra muscle to keep them safe. While one or two Enforcers is of little threat, getting caught in an Enforcer firing range is one of the last places the player would want to be.
+
+https://quake.fandom.com/wiki/Enforcer_(Q1)
+
+![image](https://user-images.githubusercontent.com/77979791/229322932-91bcfba4-2e0f-4e8e-b3db-a56399965279.png)
+
+
+***
+
 Melee: An enemy that runs up close and attacks the player with a weapon.
+
+***
 
 **Swarmer: A small, close-range enemy with low hit points. Good in swarms.**
 
@@ -8,5 +20,7 @@ For this enemy type, I plan on using Zombies. Their low HP and ability to be ins
 https://quake.fandom.com/wiki/Zombie_(Q1)
 
 ![image](https://user-images.githubusercontent.com/77979791/229322840-74a48344-bc99-4203-bc4d-4074562335b2.png)
+
+***
 
 Heavy: A large enemy that stands still, takes lots of hits to kill, does lots of damage, and has both a ranged attack and a melee attack.
