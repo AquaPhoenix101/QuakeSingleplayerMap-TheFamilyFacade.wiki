@@ -2,9 +2,9 @@ Within this map, there will be seven distinct areas with unique gameplay and sto
 
 1. Foyer: Safe (No Enemies) - This area will serve as the hub/connecting point to other areas of the house
 
-2. Kitchen: Directly accessible from the foyer, one Enforcer stands in your way. Contains a key that allows access to the study.
+2. Kitchen: Directly accessible from the foyer, one Enforcer stands in your way. Opened by default, contains a grenade launcher in a secret area.
 
-3. The Study: A large room filled with books from wall to wall. Players must fight two knights in this room. Contains the Grenade Launcher and Key for the Bedrooms.
+3. The Study: A large room filled with books from wall to wall. Players must fight two knights in this room. Opened by default ;contains Key for the Bedrooms.
 
 4. Bedrooms: Large family portraits can be found in the various bedrooms. Each bedroom has a death knight (members of the family) though only one of the bedrooms has the rune to allow access to the family crypt.
 
