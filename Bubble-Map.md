@@ -3,4 +3,4 @@ This is a bubble map diagram to show how players will progress through each area
 Areas Explanation: https://github.com/AquaPhoenix101/QuakeSingleplayerMap/wiki/Areas
 
 
-![Drawing (2)](https://user-images.githubusercontent.com/77979791/229553461-c3e674e1-797f-4e29-9e01-2415cc99bf4e.png)
+![Drawing (3)](https://user-images.githubusercontent.com/77979791/229553660-4b4f3994-396f-43bf-a3e6-870ccb80d467.png)
