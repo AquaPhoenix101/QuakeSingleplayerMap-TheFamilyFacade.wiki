@@ -1,5 +1,6 @@
-This is a bubble map diagram to show how players will progress through each area. Players will be able to traverse back and forth through each area, but the Foyer is directly connected to the kitchen and study. This is shown in the diagram via the two-sided arrows.
+This is a bubble map diagram to show how players will progress through each area. Players will be able to traverse back and forth through each area, but the Foyer is directly connected to the kitchen, study, and bedrooms. This is shown in the diagram via the two-sided arrows. However, before players can access the bedrooms, they must find the key within the foyer. 
 
 Areas Explanation: https://github.com/AquaPhoenix101/QuakeSingleplayerMap/wiki/Areas
 
-![Drawing (1)](https://user-images.githubusercontent.com/77979791/229382760-6e03edd0-36c6-4bb0-8939-5272d6602111.png)
+
+![Drawing (2)](https://user-images.githubusercontent.com/77979791/229553461-c3e674e1-797f-4e29-9e01-2415cc99bf4e.png)
