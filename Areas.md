@@ -42,7 +42,7 @@ When did these get here? These swiftly dug tunnels seem one shout away from coll
 ### Gameplay:
 Short ceilings and skinny passages make this area claustrophobic. Enemies must fight zombies and the occasional knight. Players must find the rune to allow them access to the summoning room.
 
-Summoning Room
+# Summoning Room
 ### Narrative:
 A room so large that it feels like you'd be able to fit a whole other house in here. What's the point of this room, and why is there blood everywhere?
 
