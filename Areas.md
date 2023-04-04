@@ -21,10 +21,30 @@ Lined from floor to ceiling with books, this cozy room doubles as the office for
 ### Gameplay:
 A large room filled with books from wall to wall. Players must fight two knights in this room. Opened by default ;contains Key for the Bedrooms.
 
-4. Bedrooms: Large family portraits can be found in the various bedrooms. Each bedroom has a death knight (members of the family) though only one of the bedrooms has the rune to allow access to the family crypt.
+# Bedrooms
+### Narrative:
+Each of the family members bedrooms look relatively the same. Each has their own portrait hung above their large beds; each room has a closet and dresser to help them look their best. Compared to the rest of the house, the bedrooms almost seem... normal.
 
-5. Family Crypt: Decrepit and forgotten, the only thing that can be found here is the odd zombie. Stocked with ammo and the super nail gun, players must find the entrance to the secret tunnels before going further.
+### Gameplay:
+Large family portraits can be found in the various bedrooms. Each bedroom has a death knight (members of the family) though only one of the bedrooms has the rune to allow access to the family crypt.
 
-6. Secret Tunnels: Short ceilings and skinny passages make this area claustrophobic. Enemies must fight zombies and the occasional knight. Players must find the rune to allow them access to the summoning room.
+# Family Crypt
+### Narrative:
+The family crypt is as old as the house itself. Dug along with the houses foundation, many generations of the family lay within these cobweb laden halls.
 
-7. Summoning Room: A large room filled with Cultists (Knights & Death Knights) and Enforcers - Unlike other areas, this one can only be accessed last.
+### Gameplay:
+Decrepit and forgotten, the only thing that can be found here is the odd zombie. Stocked with ammo and the super nail gun, players must find the entrance to the secret tunnels before going further.
+
+# Secret Tunnels
+### Narrative:
+When did these get here? These swiftly dug tunnels seem one shout away from collapsing in and trapping some unfortunate soul inside for the rest of their lives.
+
+### Gameplay:
+Short ceilings and skinny passages make this area claustrophobic. Enemies must fight zombies and the occasional knight. Players must find the rune to allow them access to the summoning room.
+
+Summoning Room
+### Narrative:
+A room so large that it feels like you'd be able to fit a whole other house in here. What's the point of this room, and why is there blood everywhere?
+
+### Gameplay:
+A large room filled with Cultists (Knights & Death Knights) and Enforcers - Unlike other areas, this one can only be accessed last.
