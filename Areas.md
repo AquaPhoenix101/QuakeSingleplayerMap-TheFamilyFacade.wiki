@@ -4,12 +4,22 @@ Within this map, there will be seven distinct areas with unique gameplay and sto
 ### Narrative:
 The foyer of the manor is exactly what you'd expect from a family of billionaires. High ceilings with plenty of artwork dressing the walls. A lovely introduction to a house that's filled with horrors. 
 
-## Gameplay:
+### Gameplay:
 Safe (No Enemies) - This area will serve as the hub/connecting point to other areas of the house
 
-2. Kitchen: Directly accessible from the foyer, one Enforcer stands in your way. Opened by default, contains a grenade launcher in a secret area.
+# Kitchen
+### Narrative:
+During the day, this large kitchen is filled with personal chefs waiting on the family hand and foot. The kitchen is filled with any gadget the mind could possibly fathom.
 
-3. The Study: A large room filled with books from wall to wall. Players must fight two knights in this room. Opened by default ;contains Key for the Bedrooms.
+### Gameplay:
+Directly accessible from the foyer, one Enforcer stands in your way. Opened by default, contains a grenade launcher in a secret area.
+
+# Study
+### Narrative:
+Lined from floor to ceiling with books, this cozy room doubles as the office for the patriarch of the family. Who knows, maybe the old cliché of the secret door behind the bookshelf will reign true for this house...
+
+### Gameplay:
+A large room filled with books from wall to wall. Players must fight two knights in this room. Opened by default ;contains Key for the Bedrooms.
 
 4. Bedrooms: Large family portraits can be found in the various bedrooms. Each bedroom has a death knight (members of the family) though only one of the bedrooms has the rune to allow access to the family crypt.
 
