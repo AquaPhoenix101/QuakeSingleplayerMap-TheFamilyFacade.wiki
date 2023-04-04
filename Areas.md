@@ -1,7 +1,7 @@
 Within this map, there will be seven distinct areas with unique gameplay and story elements.
 
 # Foyer
-## Narrative:
+### Narrative:
 The foyer of the manor is exactly what you'd expect from a family of billionaires. High ceilings with plenty of artwork dressing the walls. A lovely introduction to a house that's filled with horrors. 
 
 ## Gameplay:
