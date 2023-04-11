@@ -2,6 +2,7 @@ On this page you'll find the topdown maps and walkthroughs for the Foyer and the
 The steps the player will take are labeled as the numbers within the black circles.
 
 ***
+# The Foyer
 ![image](https://user-images.githubusercontent.com/77979791/231246012-5e107421-5861-4fdc-be31-af6c2fd5c9b9.png)
 
 
@@ -16,3 +17,7 @@ Once getting the keys for the bedrooms, the player can go to any of the three be
 4/5/6. The children's bedroom: is a large room set up for two kids to live and sleep in - this room contains two Rottweilers, a secret super shotgun, and one of three buttons to unlock the family crypt. Once the button is pressed, more zombies will be released in the Foyer.
 
 4/5/6. The master bedroom: is an unreasonably large room filled with ornate furniture and massive portraits of the whole family. There are several knights in this room that stand by to protect the heads of the house. This room also contains a few pickups as well as one of the three buttons needed to unlock the family crypt. Once the button is pressed, more zombies will be released in the Foyer.
+
+***
+# The Summoning Room
+![image](https://user-images.githubusercontent.com/77979791/231252022-bb060972-d819-4020-bde5-78fc3362a3df.png)
