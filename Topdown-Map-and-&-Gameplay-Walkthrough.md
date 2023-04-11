@@ -11,8 +11,8 @@ The steps the player will take are labeled as the numbers within the black circl
 ## The Bedrooms
 Once getting the keys for the bedrooms, the player can go to any of the three bedrooms in any order.
 
-The servants bedroom: is a small room that contains some ammo pickups, one of three buttons to unlock the Family Crypt, and a tunnel leading to the secret closet that contains more pickups.
+The servants bedroom: is a small room that contains some ammo pickups, one of three buttons to unlock the Family Crypt, and a tunnel leading to the secret closet that contains more pickups. Once the button is pressed, more zombies will be released in the Foyer.
 
-The children's' bedrooms is a large room set up for two kids to live and sleep in - this room contains two Rottweilers, a secret super shotgun, and one of three buttons to unlock the family crypt.
+The children's bedroom: is a large room set up for two kids to live and sleep in - this room contains two Rottweilers, a secret super shotgun, and one of three buttons to unlock the family crypt. Once the button is pressed, more zombies will be released in the Foyer.
 
-The master bedrooms
+The master bedroom: is an unreasonably large room filled with ornate furniture and massive portraits of the whole family. There are several knights in this room that stand by to protect the heads of the house. This room also contains a few pickups as well as one of the three buttons needed to unlock the family crypt. Once the button is pressed, more zombies will be released in the Foyer.
