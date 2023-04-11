@@ -19,7 +19,7 @@ Directly accessible from the foyer, one Enforcer stands in your way. Opened by d
 Lined from floor to ceiling with books, this cozy room doubles as the office for the patriarch of the family. Who knows, maybe the old cliché of the secret door behind the bookshelf will reign true for this house...
 
 ### Gameplay:
-A large room filled with books from wall to wall. Players must fight two knights in this room. Opened by default ;contains Key for the Bedrooms.
+A large room filled with books from wall to wall. Players must fight two knights in this room. Opened by default - contains Key for the Bedrooms.
 
 # Bedrooms
 ### Narrative:
