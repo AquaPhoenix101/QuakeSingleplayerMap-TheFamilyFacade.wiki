@@ -20,10 +20,10 @@ Once getting the keys for the bedrooms, the player can go to any of the three be
 
 ***
 # The Summoning Room
-![image](https://user-images.githubusercontent.com/77979791/231252022-bb060972-d819-4020-bde5-78fc3362a3df.png)
+![image](https://user-images.githubusercontent.com/77979791/231252871-654cfd9d-4822-4bd1-9d62-220e8dfe4088.png)
 
 1. Players start high up in the room, overlooking the summoning room and all the cultists (knights) within the room.
 2. They have stairs on either side of them that they can use to get to the lower levels of the room. Additionally, knights can run up the stairs to chase the players.
-3. In the middle of the room lays a raised platform with a tesla gun on it to incentivize players to go there. Once players pick up the tesla gun, the death knight is activated.
+3. In the middle of the room lays a raised platform with a tesla gun on it to incentivize players to go there. Once players pick up the rocket launcher, the death knight is activated.
 4. In order to leave the hellish mansion, the player must kill all the knights and the death knight before the level completion room opens up.
 5. The player leaves and completes the level.
