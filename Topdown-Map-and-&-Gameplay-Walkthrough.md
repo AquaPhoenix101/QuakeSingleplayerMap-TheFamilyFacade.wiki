@@ -8,6 +8,6 @@ The steps the player will take are labeled as the numbers within the black circl
 1. The player starts in the mansions entrance, this is the beginning of the level.
 2. After leaving the entrance, players are guided to the Kitchen to explore that area of the mansion. By finding the grenade launcher, zombies are let out from under the grand staircase to populate the Foyer.
 3. After dispatching of the zombies in the Foyer, the Study will open for the player to explore and find the keys for the bedrooms.
-### 
+### The Bedrooms
 4/5/6. The servants bedrooms is small - it contains some ammo pickups, one of three buttons to unlock the Family Crypt, and a tunnel leading to the secret closet that contains more pickups.
 4/5/6. The children's' bedrooms is a large room set up for two kids to live and sleep in - this room contains two Rottweilers, a secret super shotgun, and one of three buttons to unlock the family crypt.
