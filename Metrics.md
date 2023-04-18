@@ -1,4 +1,5 @@
 # Map Metrics
+### All Metrics Are Measured Using Grid 16 In Trenchbroom
 
 # Enemy Metrics
 ### Swarmer (Zombies)
