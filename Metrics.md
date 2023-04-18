@@ -9,13 +9,13 @@
 * Stairs - 2 Units Wide, 1 Unit Elevation Between Each Step
 * Walkable Ramps - 30 Degrees
 
-## Player Measurements
+### Player Measurements
 * Player Can Jump 2 Units Vertically
 * Standard Jump - 8 Unit Gap
 * Difficult Jump - 12 Unit Gap
 
 
-## Playground Screenshots
+### Playground Screenshots
 ![image](https://user-images.githubusercontent.com/77979791/232846093-e1a5519b-6d8f-4498-91ff-3f0444bcd3e2.png)
 ![image](https://user-images.githubusercontent.com/77979791/232846194-ce52c1ac-9f97-4b6c-8c0c-083a664cd487.png)
 
