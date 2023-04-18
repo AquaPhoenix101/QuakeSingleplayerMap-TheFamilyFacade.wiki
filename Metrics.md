@@ -8,6 +8,11 @@
 * Full Cover - 4 Units Tall, 2 Units Wide
 * Stairs - 2 Units Wide, 1 Unit Elevation Between Each Step
 
+## Player Measurements
+* Player Can Jump 2 Units Vertically
+* Standard Jump - 8 Unit Gap
+* Difficult Jump - 12 Unit Gap
+
 
 
 ***
