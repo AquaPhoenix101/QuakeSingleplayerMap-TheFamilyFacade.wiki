@@ -1,5 +1,5 @@
 ## Playground Video
-https://youtu.be/jr5lNrtYws4
+[Development Playground Video](https://youtu.be/jr5lNrtYws4)
 
 # Map Metrics
 ### All Metrics Are Measured Using Grid 16 In Trenchbroom
