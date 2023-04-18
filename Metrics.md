@@ -1,5 +1,16 @@
 # Map Metrics
 ### All Metrics Are Measured Using Grid 16 In Trenchbroom
+* Standard Path - 18 Units
+* Narrowest Path - 6 Units
+* Standard Doors - 7 Units
+* Small Doors - 5 Units
+* Half Cover - 2x2 Units
+* Full Cover - 4 Units Tall, 2 Units Wide
+* Stairs - 2 Units Wide, 1 Unit Elevation Between Each Step
+
+
+
+***
 
 # Enemy Metrics
 ### Swarmer (Zombies)
