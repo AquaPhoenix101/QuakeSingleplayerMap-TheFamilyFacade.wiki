@@ -1,3 +1,6 @@
+## Playground Video
+https://youtu.be/jr5lNrtYws4
+
 # Map Metrics
 ### All Metrics Are Measured Using Grid 16 In Trenchbroom
 * Standard Path - 18 Units
@@ -43,4 +46,3 @@
 * Though it easily gets out of hand, if the environment is made well a player could handle fighting 2-3 Death Knights at a time - Though I'll most likely steer away from multiple Death Knights at once due to their higher health
 * Though Death Knights have a ranged attack, it only goes horizontally - they're relatively harmless if they're not on the same plane as the player
 
-## Playground Video
