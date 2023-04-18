@@ -18,8 +18,6 @@
 ### Playground Screenshots
 ![image](https://user-images.githubusercontent.com/77979791/232846093-e1a5519b-6d8f-4498-91ff-3f0444bcd3e2.png)
 ![image](https://user-images.githubusercontent.com/77979791/232846194-ce52c1ac-9f97-4b6c-8c0c-083a664cd487.png)
-![image](https://user-images.githubusercontent.com/77979791/232846477-8afc580a-1071-439f-b4c4-fb1504c343ab.png)
-
 
 
 
@@ -44,3 +42,5 @@
 * Just like the knights, Death Knights are adaptable due to their ability for both ranged and melee attacks
 * Though it easily gets out of hand, if the environment is made well a player could handle fighting 2-3 Death Knights at a time - Though I'll most likely steer away from multiple Death Knights at once due to their higher health
 * Though Death Knights have a ranged attack, it only goes horizontally - they're relatively harmless if they're not on the same plane as the player
+
+## Playground Video
