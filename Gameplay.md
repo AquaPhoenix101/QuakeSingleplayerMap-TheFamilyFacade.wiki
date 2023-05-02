@@ -13,3 +13,11 @@ For example, the servant's room was previously unlocked by just a key. However, 
 
 ![image](https://user-images.githubusercontent.com/77979791/235775551-39caa273-a899-4aed-9bc9-531388da33dc.png)
 ![image](https://user-images.githubusercontent.com/77979791/235775756-94f3c953-b986-4e9d-a001-156a8c692653.png)
+
+
+***
+
+One piece of feedback I had received on my first iteration was that simply having the (then 3) keys next to each other was boring and felt like a chore to go to the places they unlocked. This tied in with my abstraction of the servant's room - even the keys to reach those buttons have been made more difficult to get. While the key for the kids bedroom is right on a pedestal (shown in the image below), the gold key for the master bedroom is locked in a cage that's only unlocked after taking out some enemies (the cage is shown in the video thumbnail). 
+
+![image](https://user-images.githubusercontent.com/77979791/235776815-b796eff1-5fd9-4208-8418-dd9f3be5558f.png)
+
