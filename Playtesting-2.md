@@ -18,3 +18,14 @@ The feedback I had received on aesthetics were a bit mixed. While players seemed
 # Backtracking
 In terms of backtracking, my level hardly changed in terms of what is asked of the player. However, as a response to the last round of playtests, I added more encounters during backtracking sections of the level. This was generally well received as players not only felt that the pacing was better, but that the map was more engaging as there were less sections of simply walking from point A to point B. Though the feedback I received in this regard was half-hearted, watching my players engage with my level I could tell that it was more satisfying with the new encounters I added during backtracking segments.
 ![image](https://github.com/AquaPhoenix101/QuakeSingleplayerMap-TheFamilyFacade/assets/77979791/b2f2ebbc-d098-4f3d-9a08-5fc9bcd5ebe2)
+
+# Key Takeaways
+* Greatly Improved Backtracking Engagement
+* Enjoyable Encounters
+* Lacking In Pickups
+* Too Many Busy Textures
+* Areas With Blown-out Lighting
+
+# Iteration Ideas
+Based off of this feedback, there's a handful of things that I think need attention. First and foremost, I would add more pickups throughout the map - primarily health and nail ammo. During playtesting, once players were given the nail gun they seemed to favor it over other weapons; I did not have enough nail ammo to compensate for this favorability towards the nail gun.
+Additionally, my lighting and texturing need a face lift. While they both technically work, as I've mentioned players felt that areas of the map were too busy with the textures - this would require me finding and implementing simpler textures in order to alleviate this. On a similar note, my lighting is admittedly sloppy for what's supposed to be a lavish mansion. Much of the areas have universal lighting where I feel that more moody lighting could've done me much good.
