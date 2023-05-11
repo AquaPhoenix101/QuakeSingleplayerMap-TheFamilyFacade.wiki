@@ -8,6 +8,7 @@ Compared to the previous playtest, players generally had a better sense of space
 
 # Pacing
 A similar situation occurred with pacing as it did with the navigation. Due to my addition of more enemies during backtracking sections, players generally felt the pacing was more well done compared to the first playtest. One thing that had surprised me was that I didn't have enough health pickups throughout the map - when making the map, I had felt that I almost put _too much_ health throughout the map.
+
 ![image](https://github.com/AquaPhoenix101/QuakeSingleplayerMap-TheFamilyFacade/assets/77979791/fd773170-76fe-4c7e-a366-9a9f3f07b06c)
 
 # Aesthetics
